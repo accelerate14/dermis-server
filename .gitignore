@@ -1,0 +1,27 @@
+# Python Bytecode (The __pycache__ folders in your screenshot)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments (If you create a virtual environment like venv or .env)
+.venv/
+venv/
+ENV/
+env/
+
+# Local Configuration & Secrets
+.env
+.flaskenv
+
+# IDE / Editor specific
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project-specific logs or SQLite (For your Outcome Logger)
+*.log
+*.db
+*.sqlite3
